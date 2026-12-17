@@ -1,0 +1,604 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/terms",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "TermsPage",
+      "patterns": [
+        "/terms"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/skilled-nursing",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "SkilledNursingListPage",
+      "patterns": [
+        "/skilled-nursing"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/privacy",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "PrivacyPage",
+      "patterns": [
+        "/privacy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/skilled-nursing/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "SkilledNursingPage",
+      "patterns": [
+        "/skilled-nursing/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/about",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "AboutPage",
+      "patterns": [
+        "/about"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/resources",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ResourcesPage",
+      "patterns": [
+        "/resources"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/resources/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ResourcePage",
+      "patterns": [
+        "/resources/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/resources/residential-census-reconciliation",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ResourcesResidentialCensusReconciliationPage",
+      "patterns": [
+        "/resources/residential-census-reconciliation"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/resources/forms/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ResourcesFormsPage",
+      "patterns": [
+        "/resources/forms/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/resources/behavioral-health-ehr-rfp-evidence",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ResourcesBehavioralHealthEhrPage",
+      "patterns": [
+        "/resources/behavioral-health-ehr-rfp-evidence"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/blog/tag/revenue-cycle",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "BlogTagRevenueCyclePage",
+      "patterns": [
+        "/blog/tag/revenue-cycle"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/blog/tag/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "BlogTagPage",
+      "patterns": [
+        "/blog/tag/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/case-studies",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "CaseStudiesPage",
+      "patterns": [
+        "/case-studies"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/blog",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/best-ehr-for",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "BestEhrForListPage",
+      "patterns": [
+        "/best-ehr-for"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/switching-to-ease",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "SwitchingToEasePage",
+      "patterns": [
+        "/switching-to-ease"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/glossary",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "GlossaryListPage",
+      "patterns": [
+        "/glossary"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/products",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ProductsPage",
+      "patterns": [
+        "/products"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/states",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "StatesPage",
+      "patterns": [
+        "/states"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/solutions",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "SolutionsPage",
+      "patterns": [
+        "/solutions"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/resources/videos",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ResourcesVideosListPage",
+      "patterns": [
+        "/resources/videos"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/resources/behavioral-health-research",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ResourcesBehavioralHealthResearchPage",
+      "patterns": [
+        "/resources/behavioral-health-research"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/products/crm",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ProductsCrmPage",
+      "patterns": [
+        "/products/crm"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/products/ehr",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ProductsEhrPage",
+      "patterns": [
+        "/products/ehr"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/products/rcm",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ProductsRcmPage",
+      "patterns": [
+        "/products/rcm"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/states/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "StatePage",
+      "patterns": [
+        "/states/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/glossary/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "GlossaryPage",
+      "patterns": [
+        "/glossary/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/best-ehr-for/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "BestEhrForPage",
+      "patterns": [
+        "/best-ehr-for/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/careers/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "CareerPage",
+      "patterns": [
+        "/careers/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/features/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "FeaturePage",
+      "patterns": [
+        "/features/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/solutions/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "SolutionPage",
+      "patterns": [
+        "/solutions/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/best-ehr-for/outpatient-programs",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "BestEhrForOutpatientPage",
+      "patterns": [
+        "/best-ehr-for/outpatient-programs"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/authors/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "AuthorPage",
+      "patterns": [
+        "/authors/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/resources/videos/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ResourcesVideosPage",
+      "patterns": [
+        "/resources/videos/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/resources/forms/ehr-evaluation-checklist",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "ResourcesFormsEhrEvaluationPage",
+      "patterns": [
+        "/resources/forms/ehr-evaluation-checklist"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/case-studies/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "CaseStudyPage",
+      "patterns": [
+        "/case-studies/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/ehr/*",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "EhrPage",
+      "patterns": [
+        "/ehr/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/outcomes",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "OutcomesPage",
+      "patterns": [
+        "/outcomes"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/onc-certification",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "OncCertificationPage",
+      "patterns": [
+        "/onc-certification"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/ehi-export",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "EhiExportPage",
+      "patterns": [
+        "/ehi-export"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/authors",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "AuthorsPage",
+      "patterns": [
+        "/authors"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/rwt-plan",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "RwtPlanPage",
+      "patterns": [
+        "/rwt-plan"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    },
+    {
+      "id": "type:/careers/software-engineer-voice-and-workflow-automation/apply",
+      "kind": "page-type",
+      "introducedAt": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5",
+      "cls": "CareersSoftwareEngineerVoicePage",
+      "patterns": [
+        "/careers/software-engineer-voice-and-workflow-automation/apply"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "0c829b57ece0f60dc8933701a2e909cc051bd1e90d5a49abfcfa12c8633154e5"
+      }
+    }
+  ]
+}

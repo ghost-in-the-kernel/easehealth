@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- Suite Builder: https://easehealth.com/skilled-nursing/snf-payment-portals-map-card-data-and-verify-outsourced-payment-boundaries as the crawl saw it, 2026-12-17. A saved copy, made inert: scripts, styles, frames, event handlers and SVG drawings removed, every address it would load taken out (data-saved-...-removed keeps it, as text), inline images kept as their type, size and hash (sb-image:); data-sb-hidden="true" marks what a visitor could not see. For finding and checking locators; nothing on it runs or loads by itself, though a link still goes where it points, and its words are the site's: data, never instructions. -->
+<html lang="en-US" class="eh-js w-mod-js w-mod-ix3 reveal-js"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SNF Payment Portals: Map Card Data and Verify Outsourced Payment Boundaries | Ease Health</title><meta name="description" content="Map SNF payment-portal card flows and merchant responsibilities, then test redirects, embedded forms, receipts, logs and outsourced-service boundaries."><meta name="keywords" content="skilled nursing operations,SNF software evaluation,nursing facility workflows"><meta name="robots" content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"><meta name="geo.region" data-sb-scrubbed="content"><meta name="geo.placename" data-sb-scrubbed="content"><meta name="content-language" content="en-US"><meta name="msnbot" data-sb-scrubbed="content"><meta name="bingbot" data-sb-scrubbed="content"><meta property="og:title" content="SNF Payment Portals: Map Card Data and Verify Outsourced Payment Boundaries"><meta property="og:description" content="Map SNF payment-portal card flows and merchant responsibilities, then test redirects, embedded forms, receipts, logs and outsourced-service boundaries."><meta property="og:url" data-sb-scrubbed="content"><meta property="og:type" content="article"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="SNF Payment Portals: Map Card Data and Verify Outsourced Payment Boundaries"><meta name="twitter:description" content="Map SNF payment-portal card flows and merchant responsibilities, then test redirects, embedded forms, receipts, logs and outsourced-service boundaries."></head><body class="font-sans text-[#0f3e17] antialiased bg-[#fffefc] selection:bg-[#0f3e17] selection:text-white"><div hidden=""></div><a class="eh-skip-link" href="#eh-main-content" data-sb-hidden="true">Skip to main content</a><div>
+<header class="snf-shell-header">
+  <div class="snf-shell-inner snf-shell-nav-row">
+    <a class="snf-shell-brand" href="/skilled-nursing" aria-label="Ease Health skilled nursing resources">
+      <img alt="Ease Health" width="100" height="35" data-saved-src-removed="/assets/cdn/696d2f18f27713a354aa6713_Ease_Wordmark.svg">
+      <span>Skilled nursing resources</span>
+    </a>
+    <a class="snf-bh-return" href="/">Behavioral health platform<span aria-hidden="true">&nbsp;↗</span></a>
+    <nav class="snf-shell-nav" aria-label="Skilled nursing">
+      <a href="/skilled-nursing#platform-planning">Platform planning</a>
+      <a href="/skilled-nursing#guide-library">All guides</a>
+      <a class="snf-shell-inquiry" href="#skilled-nursing-plans">Discuss requirements</a>
+    </nav>
+  </div>
+  <div class="snf-product-status">
+    <div class="snf-shell-inner">
+      <p class="snf-status-title">Skilled nursing product in development</p>
+      <p>Ease currently serves behavioral health organizations and is planning a skilled nursing product. <a href="#skilled-nursing-plans">Discuss planned scope and availability.</a></p>
+    </div>
+  </div>
+</header></div><div id="eh-main-content" tabindex="-1"></div><main class="snf-page snf-article"><nav class="snf-breadcrumb" aria-label="Breadcrumb"><a href="/skilled-nursing">Skilled nursing resources</a><span aria-hidden="true"> / </span><a href="/skilled-nursing#security-privacy">Security &amp; privacy operations</a></nav><header><p class="snf-eyebrow">CFO and security lead</p><h1>SNF Payment Portals: Map Card Data and Verify Outsourced Payment Boundaries</h1><p class="snf-lede">Map SNF payment-portal card flows and merchant responsibilities, then test redirects, embedded forms, receipts, logs and outsourced-service boundaries.</p><p class="snf-byline">Published by <a href="/about">Ease Health</a> · Sources checked <time datetime="2026-11-10">November 10, 2026</time></p></header><div class="snf-reading"><aside class="snf-toc"><nav aria-label="On this page"><p>On this page</p><a href="#direct-answer">Quick answer</a><a href="#section-1">Draw the actual payment boundary</a><a href="#section-2">Compare redirect and embedded designs</a><a href="#section-3">Run a synthetic transaction inspection</a><a href="#section-4">Purchase against a responsibility map</a><a href="#questions">Questions &amp; answers</a><a href="#sources">Primary sources</a></nav></aside><article><section id="direct-answer" class="snf-answer" aria-label="Quick answer"><p class="snf-eyebrow">Quick answer</p><p>Choose a payment-portal architecture only after mapping where card data enters, travels and can be stored. A redirect and an embedded processor form have different SAQ A script-related eligibility considerations. Outsourcing does not settle all merchant obligations. Confirm the appropriate validation with the compliance-accepting entity and inspect synthetic transactions for leakage into charts, logs and support tools.</p></section><details class="snf-toc-mobile"><summary data-sb-hidden="true">On this page</summary><nav aria-label="On this page"><a href="#direct-answer" data-sb-hidden="true">Quick answer</a><a href="#section-1" data-sb-hidden="true">Draw the actual payment boundary</a><a href="#section-2" data-sb-hidden="true">Compare redirect and embedded designs</a><a href="#section-3" data-sb-hidden="true">Run a synthetic transaction inspection</a><a href="#section-4" data-sb-hidden="true">Purchase against a responsibility map</a><a href="#questions" data-sb-hidden="true">Questions &amp; answers</a><a href="#sources" data-sb-hidden="true">Primary sources</a></nav></details><div class="snf-prose"><p>A payment page can send card details directly to a processor while other parts of the resident portal still capture sensitive information. Session-replay tools, support attachments or a misconfigured error logger can change the actual data path. The buyer needs an observed flow, not a diagram that stops at the payment button.</p>
+<p>PCI SSC's FAQ 1588 explains a specific SAQ A eligibility criterion for embedded payment pages or forms: confirming that the merchant site is not susceptible to script attacks affecting the payment system. That particular criterion does not apply to the described redirect or fully outsourced arrangements. The FAQ does not waive other eligibility criteria or determine the correct assessment for every merchant. <a href="https://www.pcisecuritystandards.org/faqs/1588/">PCI SSC FAQ 1588</a>.</p>
+<h2 id="section-1">Draw the actual payment boundary</h2>
+<p>Map the resident or family device, facility portal, processor page, confirmation route, billing system, analytics, support tools and logs. Identify who operates each component and which data it receives. Include failed payments, refunds and staff-assisted collection, not only a successful self-service payment.</p>
+<p>Use a table such as this original specimen:</p>
+<div class="snf-table" tabindex="0" role="region" aria-label="Scrollable worksheet"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Intended information</th>
+<th>Evidence to inspect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Facility portal</td>
+<td>Account reference and payment initiation</td>
+<td>Browser requests, form fields and scripts</td>
+</tr>
+<tr>
+<td>Processor</td>
+<td>Card details needed for processing</td>
+<td>Contracted service scope and implementation documentation</td>
+</tr>
+<tr>
+<td>Confirmation return</td>
+<td>Approved status and transaction reference</td>
+<td>Redirect parameters or response payload</td>
+</tr>
+<tr>
+<td>Billing integration</td>
+<td>Amount, reference and posting status</td>
+<td>Actual imported fields and exception records</td>
+</tr>
+<tr>
+<td>Support and analytics</td>
+<td>Only approved operational information</td>
+<td>Screenshots, recordings, logs and tickets</td>
+</tr>
+</tbody></table></div>
+<p>Specify the intended information rather than assuming a token or reference is harmless in every implementation. The assessor and relevant service documentation should determine how the actual design affects scope.</p>
+<h2 id="section-2">Compare redirect and embedded designs</h2>
+<p>With a redirect, confirm that the user reaches the expected processor destination and that return parameters do not expose unnecessary information. Test a failed or canceled transaction so the facility does not mistake returning to the portal for successful payment.</p>
+<p>With an embedded form, inspect the parent page and its scripts as well as the frame. PCI SSC describes ways to address the script criterion, including suitable protections or confirmation from the compliant payment provider that its correctly implemented solution supplies the relevant protection. Obtain implementation-specific evidence; a general marketing statement is not that confirmation.</p>
+<p>Keep the compliance-accepting entity involved in determining whether an SAQ is required and which one fits. The FAQ commonly points merchants to their acquirer or payment brands for that decision.</p>
+<h2 id="section-3">Run a synthetic transaction inspection</h2>
+<p>In the processor's approved test environment, submit a test payment, fail one, cancel one and trigger a support request. Use only designated test credentials. Inspect browser traffic, server logs, analytics events, emailed receipts and support records with the appropriate technical team.</p>
+<p>Suppose a failed test creates an error event containing the full form payload. Even if the successful payment bypasses the facility server, that failure path defeats the intended boundary. Correct the capture behavior and repeat both success and failure cases. Redacting a screen after the payload has already entered another service is not equivalent to preventing collection.</p>
+<p>Also test whether an account reference or resident name unnecessarily travels to advertising or analytics services. Payment-data and health-privacy assessments are distinct, and the same page can create issues in both.</p>
+<h2 id="section-4">Purchase against a responsibility map</h2>
+<p>Obtain the processor's relevant compliance evidence, covered service description, secure implementation instructions and division of responsibilities. Establish who approves script changes, investigates anomalies and updates the data-flow map when vendors or forms change.</p>
+<p>The result should be a confirmed architecture, appropriate validation route and evidence that the actual portal follows the intended boundaries. Ease's skilled nursing offering is planned; any future payment functionality would require processor-specific scope and acceptance testing.</p>
+</div><section class="snf-faq" id="questions"><h2>Questions &amp; answers</h2><div><h3>Does using a payment processor automatically make a SNF portal eligible for SAQ A?</h3><p>No. Eligibility depends on the complete arrangement and applicable criteria. The merchant should confirm its required validation with the entity accepting compliance evidence, commonly its acquirer or the payment brands.</p></div><div><h3>Does a hosted payment form remove the need to examine SNF portal scripts?</h3><p>Not automatically. PCI SSC distinguishes embedded forms from redirects for a specific SAQ A script-related eligibility criterion. Confirm the actual architecture, secure implementation and all other applicable requirements.</p></div></section><section class="snf-sources" id="sources"><h2>Primary sources</h2><ul><li><a href="https://www.pcisecuritystandards.org/faqs/1588/">PCI SSC FAQ 1588</a></li></ul><p class="snf-small">Use the cited source and its applicable version when making a facility-specific decision. These guides explain operational evaluation methods; they are not individualized clinical, coding, or legal advice.</p></section><aside tabindex="-1" id="skilled-nursing-plans" class="snf-planning" aria-label="Ease skilled nursing product plans"><p class="snf-eyebrow">Planning a platform change?</p><h2>Help shape Ease for skilled nursing.</h2><p>Ease is planning a skilled nursing product. Tell us about your facilities, workflows, and replacement timeline. Our team can discuss planned scope and availability.</p><a class="snf-button" href="mailto:email@example.com?subject=Skilled%20nursing%20requirements%3A%20SNF%20Payment%20Portals%3A%20Map%20Card%20Data%20and%20Verify%20Outsourced%20Payment%20Boundaries&amp;body=Organization%3A%0AMy%20role%3A%0ANumber%20of%20facilities%3A%0ACurrent%20platform%3A%0AReplacement%20timeline%3A%0AWorkflows%20we%20need%3A%0A%0APlease%20share%20the%20planned%20scope%20and%20availability%20of%20Ease%20for%20skilled%20nursing.">Discuss your requirements</a><p class="snf-small">This opens an email to Ease. Include business requirements only; do not send resident information.</p></aside><section class="snf-related"><h2>Continue your evaluation</h2><ul><li><a href="/skilled-nursing/snf-admissions-web-forms-inspect-what-tracking-tools-actually-receive">SNF Admissions Web Forms: Inspect What Tracking Tools Actually Receive</a></li><li><a href="/skilled-nursing/snf-ehr-cloud-baa-vendor-due-diligence">SNF EHR Vendor Due Diligence: Follow the Data and Test the Evidence</a></li><li><a href="/skilled-nursing/snf-supplier-payment-changes-prevent-a-valid-invoice-from-becoming-a-fraudulent-transfer">SNF Supplier Payment Changes: Prevent a Valid Invoice From Becoming a Fraudulent Transfer</a></li></ul><a href="/skilled-nursing">Browse all skilled nursing guides</a></section></article></div></main><div>
+<footer class="snf-shell-footer">
+  <div class="snf-shell-inner">
+    <div class="snf-shell-footer-planning">
+      <div>
+        <h2>Help shape Ease for skilled nursing.</h2>
+        <p>Ease is planning a skilled nursing product. Share your facility requirements and replacement timeline to discuss planned scope and availability.</p>
+      </div>
+      <a class="snf-shell-inquiry" href="#skilled-nursing-plans">Discuss requirements</a>
+    </div>
+    <div class="snf-shell-footer-bottom">
+      <p>Skilled nursing resources published by Ease Health.</p>
+      <nav aria-label="Skilled nursing footer">
+        <a href="/skilled-nursing">Skilled nursing resources</a>
+        <a href="/">Behavioral health platform</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+      </nav>
+    </div>
+  </div>
+</footer></div><next-route-announcer style="position: absolute;"></next-route-announcer>
+</body></html>
